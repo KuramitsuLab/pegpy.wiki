@@ -1,7 +1,7 @@
 # pegpyのcommand
 ```
-pegpy \<command\> options inputs  
-python3 main.py \<command\> options inputs  
+pegpy <command> options inputs  
+python3 main.py <command> options inputs  
 ```
 
 ## command一覧
