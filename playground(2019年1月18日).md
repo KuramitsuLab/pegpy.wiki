@@ -1,6 +1,6 @@
 # 起動方法
 引数の文字列のList中にeditから始まる文字列があればplaygroundを起動します。\
-edit:で指定されたファイルを開き、そレヲediter内に表示します。\
+edit:で指定されたファイルを開き、それをediter内に表示します。\
 例：
 > python3 pegpy/main.py parse -g math.tpeg edit
 
